@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.log
+.llama_api_key
+.ipynb_checkpoints/
